@@ -35,6 +35,6 @@
 
 **Applied concepts:** Project timeline, sprints, daily stand up, sprint planning, user stories, product increments.
 
-**Summary:** I participate in the process of technical and functional requirements collection and conceptual design of the solution. Then, all the requirements were documented and translated into User Stories, and assigned to the team members, in each sprint. I was also in charge of coordinating meetings with the client, bringing weekly summaries and present the solution increments. Also, I coordinated the integration process with the ERP and Medical System (which team was based on USA) third-parties.
+**Summary:** I participate in the process of technical and functional requirements collection and conceptual design of the solution. Then, all the requirements were documented and translated into User Stories, and assigned to the team members, in each sprint. I was also in charge of coordinating meetings with the client, bringing weekly summaries and present the solution increments. Also, I coordinated the integration process with the ERP and Medical System (which team was based on USA) third-parties, as well as the Hospital’s IT Staff.
 
 **Challenges:** Medical concepts and processes - Many people involved - Solution size and complexity
